@@ -89,14 +89,14 @@ Beberapa branch diproteksi dengan beberapa aturan agar tidak sembarangan diubah.
 
 # What you need to know next!
 
-### > [Getting Started](Getting-Started)
+## > [Getting Started](Getting-Started)
 
-### > [Developing New Feature](Developing-New-Feature)
+## > [Developing New Feature](Developing-New-Feature)
 
-### > [Fixing Bugs](Fixing-Bugs)
+## > [Fixing Bugs](Fixing-Bugs)
 
-### > [Updating UI/UX Component](Updating-UI/UX-Component)
+## > [Updating UI/UX Component](Updating-UI/UX-Component)
 
-### > [Releasing App](Releasing-App)
+## > [Releasing App](Releasing-App)
 
-### > [Hot-Fixing Bugs](Hot-Fixing-Bugs)
+## > [Hot-Fixing Bugs](Hot-Fixing-Bugs)
