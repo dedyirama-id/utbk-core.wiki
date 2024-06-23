@@ -36,7 +36,7 @@ Contoh: 1.0.3
 - **MINOR**: Increment jika ada penambahan fungsionalitas yang tetap kompatibel dengan versi sebelumnya.
 - **PATCH**: Increment jika ada perbaikan bug yang tetap kompatibel dengan versi sebelumnya.
 
-## # Branch
+## Branch
 
 Selama pengembangan aplikasi, developer menggunakan VCS (Version Control Sistem) berupa git yang diintegrasikan dengan github repositories. Dalam penggunaan VCS terdapat beberapa branch (cabang) yang dapat digunakan.
 
