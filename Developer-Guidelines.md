@@ -55,7 +55,6 @@ Pengembangan dan penulisan kode dalam project ini sangat disarankan menerapkan k
 - Nama kelas ditulis menggunakan PascalCase
     - class `Car`
 
----
 
 # Pull Request
 
