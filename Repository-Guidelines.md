@@ -97,6 +97,6 @@ Beberapa branch diproteksi dengan beberapa aturan agar tidak sembarangan diubah.
 
 [Updating UI/UX Component](Updating-UI/UX-Component)
 
-[Releasing App](Releasing App)
+[Releasing App](Releasing-App)
 
-[Hot-Fixing Bugs](Hot-Fixing Bugs)
+[Hot-Fixing Bugs](Hot-Fixing-Bugs)
