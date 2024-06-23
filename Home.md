@@ -76,9 +76,7 @@ UTBK Core adalah aplikasi web yang memiliki fitur untuk membantu pengguna dalam 
 
 
 ## 💰 Bussiness Model
-<aside>
-❗ Untuk saat ini, pengembangan UTBK Core tidak difokuskan kepada tujuan bisnis. Pada tahap awal, UTBK Core akan dirilis secara gratis. Selanjutnya akan dilakukan evaluasi kembali apakah memungkinkan salah satu atau beberapa bussiness model ini dijalankan.
-</aside>
+> ❗ Untuk saat ini, pengembangan UTBK Core tidak difokuskan kepada tujuan bisnis. Pada tahap awal, UTBK Core akan dirilis secara gratis. Selanjutnya akan dilakukan evaluasi kembali apakah memungkinkan salah satu atau beberapa bussiness model ini dijalankan.
 - **Iklan:** Menampilkan iklan, dengan biaya langganan untuk menghapus iklan.
 - **Kontent berbayar:** Beberapa fitur dibuka secara gratis dengan batasan. Biaya langganan diberikan untuk mengakses fitur lengkap.
 - **Tryout:** Mengadakan tryout berbayar atau menyediakan platform tryout untuk kerja sama.
