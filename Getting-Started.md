@@ -22,7 +22,7 @@ Untuk memulai pengembangan, pertama tama perlu memiliki folder repository agar b
     ```
     
 7. Buka folder project (repository hasil clone) menggunakan code editor. Misal menggunakan vscode.
-8. Buka terminal pada code editor (untuk vscode klik `ctrl + ` [backtics]` ), jalankan perintah berikut.
+8. Buka terminal pada code editor (untuk vscode klik `ctrl + [backtics]` ), jalankan perintah berikut.
     
     ```powershell
     git config core.hooksPath .githooks
