@@ -87,16 +87,16 @@ Branch yang digunakan untuk perbaikan bug secara cepat apabila ditemukan bug pad
 
 Beberapa branch diproteksi dengan beberapa aturan agar tidak sembarangan diubah. Salah satunya dengan aturan Pull Request Only, artinya untuk menggabungkan branch hanya bisa dilakukan melalui Pull Request (PR). 
 
-# 💡 Next to know!
+# What you need to know next!
 
-[Getting Started](Getting-Started)
+### > [Getting Started](Getting-Started)
 
-[Developing New Feature](Developing-New-Feature)
+### > [Developing New Feature](Developing-New-Feature)
 
-[Fixing Bugs](Fixing-Bugs)
+### > [Fixing Bugs](Fixing-Bugs)
 
-[Updating UI/UX Component](Updating-UI/UX-Component)
+### > [Updating UI/UX Component](Updating-UI/UX-Component)
 
-[Releasing App](Releasing-App)
+### > [Releasing App](Releasing-App)
 
-[Hot-Fixing Bugs](Hot-Fixing-Bugs)
+### > [Hot-Fixing Bugs](Hot-Fixing-Bugs)
