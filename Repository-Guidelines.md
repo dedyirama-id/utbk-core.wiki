@@ -95,7 +95,7 @@ Beberapa branch diproteksi dengan beberapa aturan agar tidak sembarangan diubah.
 
 ## > [Fixing Bugs](Fixing-Bugs)
 
-## > [Updating UI/UX Component](Updating-UIUX-Component)
+## > [Updating UI/UX Components](Updating-UIUX-Components)
 
 ## > [Releasing App](Releasing-App)
 
