@@ -1,12 +1,12 @@
 > 📌 Dokumentasi ini memberikan guidelines dalam pengembangan project secara keseluruhan. Daftar guidelines akan diperbarui secara berkala.
 
-# Coding Style
+# # Coding Style
 
 Pengembangan dan penulisan kode dalam project ini sangat disarankan menerapkan konsep *Javascript Clean Code.* Sebagian besar aturan dalam pengembangan project akan didasarkan pada konsep *Javascript Clean Code* tersebut.
 
 [https://github.com/ryanmcdermott/clean-code-javascript](https://github.com/ryanmcdermott/clean-code-javascript)
 
-# Naming Rules
+# # Naming Rules
 
 > Seluruh penulisan penamaan menggunakan bahasa inggris
 
@@ -56,7 +56,7 @@ Pengembangan dan penulisan kode dalam project ini sangat disarankan menerapkan k
     - class `Car`
 
 
-# Pull Request
+# # Pull Request
 
 Untuk membuat Pull Request terdapat beberapa aturan yang perlu diikuti.
 
@@ -70,3 +70,7 @@ Untuk membuat Pull Request terdapat beberapa aturan yang perlu diikuti.
 
 ## Detail
 - Pull request yang merupakan bagian dari suatu task project harus dihubungkan ke task terkait.
+
+# # Branch 
+- Nama branch menggunakan lowercase
+- Branch yang merupakan bagian dari task yang memiliki package ID (PID) harus diberikan PID pada nama branch `<container>/<pid>/<branch-name>`
