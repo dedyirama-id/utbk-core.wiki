@@ -30,6 +30,8 @@ SemVer: <major>.<minor>.<patch>
 Contoh: 1.0.3
 ```
 
+> Tag dan penamaan versi menggunakan prefix `v`. (contoh: realase/v1.0.0)
+
 ## Format Dasar
 
 - **MAJOR**: Increment jika ada perubahan besar yang tidak kompatibel dengan versi sebelumnya.
