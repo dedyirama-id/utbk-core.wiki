@@ -25,7 +25,7 @@ Untuk memulai pengembangan, pertama tama perlu memiliki folder repository agar b
 8. Buka terminal pada code editor (untuk vscode klik `ctrl + [backtics]` ), jalankan perintah berikut.
     
     ```powershell
-    git config core.hooksPath .githooks
+    pnpm install
     ```
     
 9. Cloning repository telah berhasil di-set up. Selamat bekerja!
