@@ -35,7 +35,8 @@ main
 5. Lakukan penambahan atau perubahan komponen UI/UX langsung pada folder sub-project.
   
     > 📌 Operasi perubahan atau penambahan file dilakukan langsung pada folder sub-project terkait.
-    > Misal terdapat penambahan file ikon untuk “send-button” pada package “landing-page”, maka file ikon dicopy pada folder <repository>/packages/frontend/landingpage/src`
+
+    > Misal terdapat penambahan file ikon untuk “send-button” pada package “landing-page”, maka file ikon dicopy pada folder `<repository>/packages/frontend/landing-page/src/assets` untuk file yang harus melalui proses front-end atau `<repository>/packages/frontend/landing-page/public/` untuk file yang tidak melewati proses front-end.
  
     
 6. Commit perubahan yang dilakukan
