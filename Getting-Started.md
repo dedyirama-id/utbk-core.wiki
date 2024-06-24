@@ -4,8 +4,10 @@ Untuk memulai pengembangan, pertama tama perlu memiliki folder repository agar b
 ## Pre-requisite
 
 - Memiliki akun github
-- Memiliki git yang telah terinstall pada perangkat
+- Memiliki git yang telah terinstall pada perangkat. 
 - Memiliki code editor yang telah terinstall (mis. vscode)
+- Nodejs telah terinstall, disarankan install melalui nvm. [tutorial](https://youtu.be/gDJcEt7pPv8?si=8mitgSYHB3c56rVo)
+- pnpm telah terinstall. Jika Nodejs telah terinstall jalankan `npm install -g pnpm`.
 
 
 ## Setup Repository
